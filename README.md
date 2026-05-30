@@ -1,8 +1,9 @@
 ## Hi there 👋
-・I am a first-year master’s student at Osaka Public University.
+・I am a first-year master’s student at Osaka Metropolitan University.
+
 ・I am conducting research on developing a system to help players improve their skills in rhythm games.
 
-**Languages**: Python
+[![My Skills](https://skillicons.dev/icons?i=py,html,css,wasm)](https://skillicons.dev)
 
 <!--
 **hijikidesu/hijikidesu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
