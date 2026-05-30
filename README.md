@@ -3,7 +3,7 @@
 
 ・I am conducting research on developing a system to help players improve their skills in rhythm games.
 
-[![My Skills](https://skillicons.dev/icons?i=py,html,css,wasm)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py)](https://skillicons.dev)
 
 <!--
 **hijikidesu/hijikidesu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
